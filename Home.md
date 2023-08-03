@@ -14,13 +14,14 @@ You must set an avatar image! It doesn't need to be a photo of you, but make it 
 ## Code of Conduct
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Expect action from an admin if you break the rules.
 
+#shit-chat is still for respectful comms despite the name.
+
 We do not have many rules, but they are:
 
 ### Be Mindful
 Members should be careful about sharing anything from the Slack which should be considered privileged information.
 
 ### Don't Be A Dick
-
 Being a dick could include:
 * Making someone feel stupid or shamed for asking a question
 * Using non-inclusive language
@@ -31,7 +32,7 @@ Being a dick could include:
 * Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
 * Trolling. Posting something for the sole purpose of starting an argument or annoying other people.
 
-### Reporting Concerns & Violations
+## Reporting Concerns & Violations
 If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM @val immediately.
 
 License
