@@ -24,11 +24,12 @@ Members should be careful about sharing anything from the Slack which should be 
 Being a dick could include:
 * Making someone feel stupid or shamed for asking a question
 * Using non-inclusive language
+* Being in any way aggressive with anyone else
 * Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
 * Feigned surprise. When someone says “I don’t know what X is”, you don’t say “You don’t know what X is?!” or “I can’t believe you don’t know what X is!”.
 * Well-actuallys. That is the pedantic corrections that don’t make a difference to the conversation that’s happening.
 * Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
-* Trolling. Posting something for the sole purpose of starting an argument or annoying other people is stupid.
+* Trolling. Posting something for the sole purpose of starting an argument or annoying other people.
 
 ### Reporting Concerns & Violations
 If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM @val immediately.
