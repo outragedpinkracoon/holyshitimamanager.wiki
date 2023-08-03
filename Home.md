@@ -1,1 +1,38 @@
-Welcome to the holyshitimamanager wiki!
+The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, respectful place for engineering managers to hang out. It is exclusively for pracitising and aspiring engineering managers, and should be a safe space for them to share and talk.
+
+## Admins
+
+If you need help or if you have problems with or concerns about someone in, contact @val in DMs.
+
+## Policies
+You are expected to adhere to the Code of Conduct below.
+
+You can invite new people to Slack and you don't need to ask permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must be a want to be manager, or a practicing engineering manager. People that are added that do not act in the spirit of this community will be removed at Admin discretion - this is a safe space for managers.
+
+You must set an avatar image! It doesn't need to be a photo of you, but make it something to show your humanity.
+
+## Code of Conduct
+We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Expect action from an admin if you break the rules.
+
+We do not have many rules, but they are:
+
+### Be Mindful
+Members should be careful about sharing anything from the Slack which should be considered privileged information.
+
+### Don't Be A Dick
+
+Being a dick could include:
+* Making someone feel stupid or shamed for asking a question
+* Using non-inclusive language
+* Being in any way aggressive with anyone else
+* Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
+* Feigned surprise. When someone says “I don’t know what X is”, you don’t say “You don’t know what X is?!” or “I can’t believe you don’t know what X is!”.
+* Well-actuallys. That is the pedantic corrections that don’t make a difference to the conversation that’s happening.
+* Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
+* Trolling. Posting something for the sole purpose of starting an argument or annoying other people.
+
+### Reporting Concerns & Violations
+If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM @val immediately.
+
+License
+Originally written by [Judy2k](https://github.com/TheSlack/docs/wiki/The-Judy2k-Slack), modified by the Holy Shit I'm a Manager admins, and retains the [CC-BY-4.0](https://choosealicense.com/licenses/cc-by-4.0/) license - copy it, change it, and credit us. 💻❤️
