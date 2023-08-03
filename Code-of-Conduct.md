@@ -1,5 +1,3 @@
-This code of conduct is lovingly borrowed from Judy2k - 
-
 The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, respectful place for (mainly technical) people to hang out. The majority of us are in Edinburgh but that's not a rule!
 
 ## Admins
