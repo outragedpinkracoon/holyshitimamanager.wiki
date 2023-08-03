@@ -1,8 +1,8 @@
-The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, respectful place for (mainly technical) people to hang out. The majority of us are in Edinburgh but that's not a rule!
+The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, respectful place for engineering managers to hang out. It is exclusively for pracitising and aspiring engineering managers, and should be a safe space for them to share and talk.
 
 ## Admins
 
-If you need help or if you have problems with or concerns about someone in the Judy2k Slack, contact @val in DMs.
+If you need help or if you have problems with or concerns about someone in, contact @val in DMs.
 
 ## Policies
 You are expected to adhere to the Code of Conduct below.
