@@ -19,7 +19,7 @@ We do not tolerate harassment of people in any form, including but not limited t
 We do not have many rules, but they are:
 
 ### Be Mindful
-Members should be careful about sharing anything from the Slack which should be considered privileged information.
+Members should be careful about sharing anything from the Slack which could be considered confidential information e.g. when discussing jobs or CVs.
 
 ### Don't Be A Dick
 Being a dick could include:
