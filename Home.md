@@ -29,6 +29,8 @@ Keep discussions inside of threads so that we can keep the main channels nice an
 
 Favour sharing over criticising, and if you do feel particularly unhappy or concerned about anything that is shared DM an admin about it and they handle it.
 
+Only Admins can create new channels, drop us a DM if you have a use case.
+
 ## Code of Conduct
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Expect action from an admin if you break the rules.
 
