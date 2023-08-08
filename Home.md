@@ -6,7 +6,7 @@ If you need help or if you have problems with or concerns about someone in, cont
 
 ## Main Channels
 
-### default when you join
+### default
 * general (announcements, mainly used by admins)
 * introductions (say hi!)
 * ask-a-question (ask your peers for help or ideas)
