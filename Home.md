@@ -4,7 +4,7 @@ The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, res
 
 If you need help or if you have problems with or concerns about someone in, contact @val or @chris in DMs.
 
-## Main Channels
+## Channels
 
 ### default
 * general (announcements, mainly used by admins)
