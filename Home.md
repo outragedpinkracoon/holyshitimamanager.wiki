@@ -46,11 +46,10 @@ Being mean could include:
 * Making someone feel stupid or shamed for asking a question or posting a piece of content
 * Using non-inclusive language
 * Being in any way aggressive with anyone else
-* Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
+* Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management and leadership... and raccoons)
 * Doing pedantic corrections that don’t make a difference to the conversation that’s happening.
 * Telling someone totally obvious facts that are patronising.
-* Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
-* Trolling. Posting something for the sole purpose of starting an argument or annoying other people.
+* Posting something for the sole purpose of starting an argument or annoying other people.
 
 ## Reporting Concerns & Violations
 If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM an admin immediately.
