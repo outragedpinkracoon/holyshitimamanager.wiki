@@ -2,7 +2,7 @@ The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, res
 
 ## Admins
 
-If you need help or if you have problems with or concerns about someone in, contact @val in DMs.
+If you need help or if you have problems with or concerns about someone in, contact @val or @chris in DMs.
 
 ## Policies
 You are expected to adhere to the Code of Conduct below.
@@ -32,13 +32,13 @@ Being mean could include:
 * Being in any way aggressive with anyone else
 * Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
 * Feigned surprise. When someone says “I don’t know what X is”, you don’t say “You don’t know what X is?!” or “I can’t believe you don’t know what X is!”.
-* Well-actuallys. That is the pedantic corrections that don’t make a difference to the conversation that’s happening.
-* Mansplaining. Telling someone totally obvious facts that are patronising.
+* Doing pedantic corrections that don’t make a difference to the conversation that’s happening.
+* Telling someone totally obvious facts that are patronising.
 * Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
 * Trolling. Posting something for the sole purpose of starting an argument or annoying other people.
 
 ## Reporting Concerns & Violations
-If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM @val immediately.
+If you have a problem or concern in the Slack (or you witness someone breaking the Code of Conduct) please DM an admin immediately.
 
 License
 Originally written by [Judy2k](https://github.com/TheSlack/docs/wiki/The-Judy2k-Slack), modified by the Holy Shit I'm a Manager admins, and retains the [CC-BY-4.0](https://choosealicense.com/licenses/cc-by-4.0/) license - copy it, change it, and credit us. 💻❤️
