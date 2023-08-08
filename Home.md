@@ -31,7 +31,6 @@ Being mean could include:
 * Using non-inclusive language
 * Being in any way aggressive with anyone else
 * Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
-* Feigned surprise. When someone says “I don’t know what X is”, you don’t say “You don’t know what X is?!” or “I can’t believe you don’t know what X is!”.
 * Doing pedantic corrections that don’t make a difference to the conversation that’s happening.
 * Telling someone totally obvious facts that are patronising.
 * Fanboy-ism. Just because Coaching tool X has feature Y doesn't mean everyone who doesn't use it is making the biggest mistake of their lives.
