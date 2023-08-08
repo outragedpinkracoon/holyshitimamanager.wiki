@@ -4,12 +4,26 @@ The Holy Shit I'm a Manager Slack is intended to be an inclusive, welcoming, res
 
 If you need help or if you have problems with or concerns about someone in, contact @val or @chris in DMs.
 
+## Main Channels
+
+### default when you join
+* general (announcements, mainly used by admins)
+* introductions (say hi!)
+* ask-a-question (ask your peers for help or ideas)
+* sharing-is-caring (where to put all your lovely learning!)
+
+### optional
+* pets (show me them all!)
+* shit-chat (random non-work bants)
+
 ## Policies
 You are expected to adhere to the Code of Conduct below.
 
 You can invite new people to Slack and you don't need to ask permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must be a want to be manager, or a practicing engineering manager. People that are added that do not act in the spirit of this community will be removed at Admin discretion - this is a safe space for managers.
 
 Please do set an avatar image, ideally involving a raccoon.
+
+Introduce yourself in the introductions channel!
 
 Keep discussions inside of threads so that we can keep the main channels nice and tidy for new joiners and to encourage sharing of content.
 
