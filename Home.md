@@ -9,7 +9,9 @@ You are expected to adhere to the Code of Conduct below.
 
 You can invite new people to Slack and you don't need to ask permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must be a want to be manager, or a practicing engineering manager. People that are added that do not act in the spirit of this community will be removed at Admin discretion - this is a safe space for managers.
 
-You must set an avatar image! It doesn't need to be a photo of you, but make it something to show your humanity.
+Please do set an avatar image, ideally involving a raccoon.
+
+Keep discussions inside of threads so that we can keep the main channels nice and tidy for new joiners and to encourage sharing of content.
 
 ## Code of Conduct
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Expect action from an admin if you break the rules.
@@ -21,9 +23,9 @@ We do not have many rules, but they are:
 ### Be Mindful
 Members should be careful about sharing anything from the Slack which could be considered confidential information e.g. when discussing jobs or CVs.
 
-### Don't Be A Dick
-Being a dick could include:
-* Making someone feel stupid or shamed for asking a question
+### Don't Be Mean
+Being mean could include:
+* Making someone feel stupid or shamed for asking a question or posting a piece of content
 * Using non-inclusive language
 * Being in any way aggressive with anyone else
 * Consistently talking about unrelated topics in inappropriate channels (we're here to talk about management, not the programming language of the month)
