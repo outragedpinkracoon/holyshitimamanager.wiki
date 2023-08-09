@@ -12,8 +12,6 @@ If you need help or if you have problems with or concerns about someone in, cont
 * ask-a-question (ask your peers for help or ideas)
 * sharing-is-caring (where to put all your lovely learning!)
 * shit-chat (random non-work bants)
-
-### optional
 * pets (show me them all!)
 
 ## Policies
