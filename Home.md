@@ -11,10 +11,10 @@ If you need help or if you have problems with or concerns about someone in, cont
 * introductions (say hi!)
 * ask-a-question (ask your peers for help or ideas)
 * sharing-is-caring (where to put all your lovely learning!)
+* shit-chat (random non-work bants)
 
 ### optional
 * pets (show me them all!)
-* shit-chat (random non-work bants)
 
 ## Policies
 You are expected to adhere to the Code of Conduct below.
