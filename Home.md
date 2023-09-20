@@ -13,6 +13,7 @@ If you need help or if you have problems with or concerns about someone in, cont
 * sharing-is-caring (where to put all your lovely learning!)
 * shit-chat (random non-work bants)
 * pets (show me them all!)
+* jobs (share open roles, or ask about this - optional channel)
 
 ## Policies
 You are expected to adhere to the Code of Conduct below.
