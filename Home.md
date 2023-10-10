@@ -33,7 +33,7 @@ Only Admins can create new channels, drop us a DM if you have a use case.
 ## Code of Conduct
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Your account will be deactivated without notice in these circumstances.
 
-This is a globally distributed community with people from varied backgrounds and working situations. Have your opinions, but don't step on anyone else in the process or consistently share things that will make others feel uncomfortable.
+This is a globally distributed community with people from varied backgrounds and working situations, and that includes believing in remote-first and flexible working. Have your opinions, but don't step on anyone else in the process or consistently share things that will make others feel uncomfortable.
 
 #shit-chat is still for respectful comms despite the name.
 
