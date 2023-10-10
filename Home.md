@@ -18,20 +18,20 @@ If you need help or have problems with or concerns about someone, contact @val o
 ## Policies
 You must adhere to the Code of Conduct below, and any violation of this code of conduct will be subject to review by an Admin and may result in an Admin deactivating your account without notice.
 
-Admins may remove people who do not act in the spirit of this community.
+Admins may at any time deactivate accounts of people who do not act in the spirit of this community.
 
-You can invite new people to Slack without asking permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must act in the spirit of this community and be interested in growing their Engineering Management skills.
-
+### First Steps
 Please do set an avatar image, ideally involving a raccoon.
-
 Introduce yourself in the introductions channel!
 
-Keep discussions inside threads to keep the main channels nice and tidy for new joiners and encourage content sharing.
+### Inviting Others
+You can invite new people to Slack without asking permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must act in the spirit of this community and be interested in growing their Engineering Management skills.
 
+### Chat Etiquette
+Keep discussions inside threads to keep the main channels nice and tidy for new joiners and encourage content sharing.
 Please add emojis to people's posts so they know you liked it!
 
-Favour sharing over criticising, and if you feel particularly unhappy or concerned about anything shared, DM an Admin, and they handle it.
-
+### New Channels
 Only Admins can create new channels; DM us if you have a use case.
 
 ## Code of Conduct
@@ -52,6 +52,7 @@ Members should be careful about sharing anything from Slack that could be consid
 * Engage in a healthy, respectful, constructive debate; never start an argument for the sake of it..
 * Keep the content on topic about management and leadership (and pets).
 * Be mindful of other people's working preferences and needs and how your opinions might make them feel (e.g. if you think return-to-office mandates are the best thing ever).
+* Always favour sharing over criticising.
 
 ## Reporting Concerns & Violations
 If you have a problem or concern in Slack (or witness someone breaking the Code of Conduct), immediately DM an Admin with a link to the content in question.
