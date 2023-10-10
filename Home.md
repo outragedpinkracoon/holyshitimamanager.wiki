@@ -6,14 +6,19 @@ If you need help or have problems with or concerns about someone, contact @val o
 
 ## Channels
 
-### default
+### Channels Everyone Is In
 * general (announcements, mainly used by Admins)
 * introductions (say hi!)
 * ask-a-question (ask your peers for help or ideas)
 * sharing-is-caring (where to put all your lovely learning!)
 * shit-chat (random non-work bants)
-* pets (show me them all!)
-* jobs (share open roles, or ask about this - optional channel)
+
+### Optional Channels You Can Join
+* pets (cats, dogs, racoons...)
+* jobs (share open roles, or ask about this)
+
+### New Channels
+Only Admins can create new channels; DM us if you have a use case.
 
 ## Policies
 You must adhere to the Code of Conduct below, and any violation of this code of conduct will be subject to review by an Admin and may result in an Admin deactivating your account without notice.
@@ -30,9 +35,6 @@ You can invite new people to Slack without asking permission, but please conside
 ### Chat Etiquette
 Keep discussions inside threads to keep the main channels nice and tidy for new joiners and encourage content sharing.
 Please add emojis to people's posts so they know you liked it!
-
-### New Channels
-Only Admins can create new channels; DM us if you have a use case.
 
 ## Code of Conduct
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. An Admin will deactivate your account without notice in these circumstances.
