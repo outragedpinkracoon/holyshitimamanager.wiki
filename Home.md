@@ -31,11 +31,11 @@ Favour sharing over criticising, and if you do feel particularly unhappy or conc
 Only Admins can create new channels, drop us a DM if you have a use case.
 
 ## Code of Conduct
-We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Expect action from an admin if you break the rules.
+We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. Your account will be deactivated without notice in these circumstances.
+
+This is a globally distributed community with people from varied backgrounds and working situations. Have your opinions, but don't step on anyone else in the process or consistently share things that will make others feel uncomfortable.
 
 #shit-chat is still for respectful comms despite the name.
-
-We do not have many rules, but they are:
 
 ### Be Mindful
 Members should be careful about sharing anything from the Slack which could be considered confidential information e.g. when discussing jobs or CVs.
