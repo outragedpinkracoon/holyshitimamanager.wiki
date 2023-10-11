@@ -2,7 +2,7 @@ The Holy Shit I'm a Manager Slack is an inclusive, welcoming, respectful place f
 
 ## Admins
 
-If you need help or have problems with or concerns about someone, contact @val or @chris in DMs.
+The community Admins are '@val' Valerie Dryden and '@Rachel W' Rachel Westwater.
 
 ## Channels
 
