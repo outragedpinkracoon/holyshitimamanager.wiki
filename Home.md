@@ -2,7 +2,7 @@ The Holy Shit I'm a Manager Slack is an inclusive, welcoming, respectful place f
 
 ## Admins
 
-The community Admins are '@val' Valerie Dryden and '@Rachel W' Rachel Westwater.
+The community Admins are '@val' Valerie Dryden, '@Rachel W' Rachel Westwater and '@Hannah Paine' Hanna Paine.
 
 ## Channels
 
