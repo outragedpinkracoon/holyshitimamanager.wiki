@@ -16,6 +16,7 @@ The community Admins are '@val' Valerie Dryden, '@Rachel W' Rachel Westwater and
 ### Optional Channels You Can Join
 * pets (cats, dogs, racoons...)
 * jobs (share open roles, or ask about this)
+* work-and-wander (share travel photos and stories, requested by the community!)
 
 ### New Channels
 Only Admins can create new channels; DM us if you have a use case.
