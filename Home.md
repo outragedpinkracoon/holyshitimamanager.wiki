@@ -38,6 +38,8 @@ Keep discussions inside threads to keep the main channels nice and tidy for new 
 Please add emojis to people's posts so they know you liked it!
 
 ## Code of Conduct
+The HSIAM community exists to discuss leadership and management, but respectful off-topic conversation is encouraged in the other defined channels.
+
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. An Admin will deactivate your account without notice in these circumstances.
 
 #shit-chat is still for respectful comms despite the name.
