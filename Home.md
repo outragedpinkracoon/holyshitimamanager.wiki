@@ -37,6 +37,10 @@ You can invite new people to Slack without asking permission, but please conside
 Keep discussions inside threads to keep the main channels nice and tidy for new joiners and encourage content sharing.
 Please add emojis to people's posts so they know you liked it!
 
+## Anonymous Messages
+
+Some channels like #ask-a-question have the ability to use /anonymous to ask and reply to messages without revealing your username. Please use responsibly and in line with these guidelines. Abuse of the bot may result in being deactivated.
+
 ## Code of Conduct
 The HSIAM community exists to discuss leadership and management, but respectful off-topic conversation is encouraged in the other defined channels.
 
